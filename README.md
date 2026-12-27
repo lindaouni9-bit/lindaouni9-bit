@@ -22,6 +22,6 @@ I am a **Business Intelligence** student at **Esprit School of Business** (Tunis
 ### 📌 Featured Projects
 
 - **[Tunisia Dam Reserves Forecasting](https://github.com/lindaouni9-bit/tunisia-dam-reserves-forecasting):** Time-series analysis and predictive modeling (ARIMA, SARIMA, LSTM) on national dam water reserves to support data-driven water management.
-- **Commercial Data Warehouse & Revenue Analytics:** End-to-end Star Schema data warehouse built with **Talend** paired with an interactive **Power BI** dashboard analyzing sales performance, seasonal trends, and geographic insights.
+- * **[Barcelona after Tourist Flats](https://github.com/lindaouni9-bit/barcelona-airbnb-lakehouse):** End-to-end **Data Lakehouse** built with **Databricks, PySpark & Delta Lake** (Medallion architecture, star schema) paired with an interactive **Power BI** report and ML price model measuring €184M in exposed Airbnb revenue.
 - **FinanceFlow (Personal Finance Manager):** Full-stack web application built with **Django & Python** (MVT architecture) featuring a relational database and a financial health tracking dashboard.
 - **QATRA (Smart Irrigation DSS):** Award-winning Decision Support System (INJAZ Incubation) designed to optimize sustainable agricultural irrigation from collected field data.
